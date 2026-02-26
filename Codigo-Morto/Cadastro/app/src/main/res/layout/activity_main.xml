@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutCadastro"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#023047"
+    android:orientation="vertical" >
+
+    <TextView
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#219EBC"
+        android:gravity="center"
+        android:text="Cadastro"
+        android:textColor="#000000"
+        android:textSize="40sp"
+        android:typeface="serif" />
+
+    <EditText
+        android:id="@+id/editNome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:backgroundTint="#FFFFFF"
+        android:hint="Nome:"
+           android:textColor="#FFFFFF"
+        android:textColorHint="#AAAAAA"
+        />
+
+    <EditText
+        android:id="@+id/editEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="E-mail:"
+        android:inputType="textEmailAddress"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FFFFFF"
+        android:textColorHint="#AAAAAA"
+        android:layout_marginTop="25dp"/>
+
+    <EditText
+        android:id="@+id/editPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Senha:"
+        android:inputType="textPassword"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FFFFFF"
+        android:textColorHint="#AAAAAA"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Responda as 3 Perguntas a baixo para logar caso você esqueça a sua senha de acesso:"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginTop="50dp"/>
+
+    <TextView
+        android:id="@+id/Pergunta1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Se você fosse um animal, qual você seria?"
+        android:textColor="#FFFFFF"
+        android:textSize="17dp"
+        android:layout_marginTop="50dp" />
+
+    <EditText
+        android:id="@+id/respostaPergunta1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Resposta: "
+        android:textColor="#FFFFFF"
+        android:textColorHint="#AAAAAA"
+        android:backgroundTint="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/Pergunta2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Qual sua viagem dos sonhos?"
+        android:textColor="#FFFFFF"
+        android:textSize="17dp"
+        android:layout_marginTop="40dp"/>
+
+    <EditText
+        android:id="@+id/respostaPergunta2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Resposta: "
+        android:textColor="#FFFFFF"
+        android:textColorHint="#AAAAAA"
+        android:backgroundTint="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/Pergunta3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Qual seu filme favorito?"
+        android:textColor="#FFFFFF"
+        android:textSize="17dp"
+        android:layout_marginTop="40dp"/>
+
+    <EditText
+        android:id="@+id/respostaPergunta3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Resposta: "
+        android:textColor="#FFFFFF"
+        android:textColorHint="#AAAAAA"
+        android:backgroundTint="#FFFFFF" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cadastre-se"
+        android:backgroundTint="#219EBC"
+        android:layout_marginTop="50dp"/>
+
+</LinearLayout>
