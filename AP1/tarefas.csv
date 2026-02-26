@@ -1,0 +1,8 @@
+Tarefa,Açao,Dado,
+Abrir o iniciar,tecla,win
+Digitar aplicativo,texto,Google Chrome
+Pressionar Enter,tecla,Enter
+Espera,espera,2
+Clicar na barra de pesquisa,click,coordenadas
+Pesquisar clima,texto,Previsão do tempo 
+Pressionar Enter,tecla,Enter

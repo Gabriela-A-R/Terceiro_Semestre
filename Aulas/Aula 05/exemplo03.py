@@ -1,0 +1,16 @@
+'''
+Buscar noticias em um site simples:
+https://g1.globo.com
+'''
+
+import requests
+from bs4 import BeautifulSoup
+
+url = 'https://g1.globo.com'
+res = requests.get(url, headers={'User-Agent':'Mozilla/5.0'})
+soup = BeautifulSoup(res.text, 'html.parser')
+
+for manchete in soup.find_all('a', class_='feed-post-link'):
+    print(manchete.text.strip())
+
+

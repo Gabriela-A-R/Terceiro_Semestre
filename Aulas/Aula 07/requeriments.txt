@@ -1,0 +1,4 @@
+pip install pandas
+pip install openpyxl -. trabalhar com excel
+pip install python-docx ->trabalhar com word
+pip install reportlab -> trabalhar com pdf
